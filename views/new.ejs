@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create New chat</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <h3>Write a new chat...</h3>
+    <form method="POST" action="/chats">
+        <input placeholder="write sender name" name="to">
+        <br><br>
+        <textarea name="msg" placeholder="type a msg here" ></textarea>
+        <br><br>
+        <input placeholder="add receiver name" name="from">
+        <br><br>
+        <button>send a chat</button>
+    </form>
+</body>
+</html>
